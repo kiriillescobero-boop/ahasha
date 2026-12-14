@@ -1,0 +1,66 @@
+# categoria	numero	titulo	descripcion (lo que se pide a Canva)
+otono	1	Calabazas en el porche	calabazas de varios tamaños en el porche de una casa de madera con hojas de otoño, farolillos y una manta de cuadros
+otono	2	Sendero de otoño	sendero en un bosque otoñal con árboles rojos, naranjas y amarillos, hojas caídas en el suelo y luz de la tarde entre los troncos
+otono	3	Ardilla con nueces	ardilla roja con una nuez entre las patas sobre un tronco con musgo, setas y hojas de arce naranjas alrededor, en un bosque de otoño
+otono	4	Cesta de manzanas	cesta de mimbre llena de manzanas rojas y verdes sobre una mesa de madera junto a una ventana con árboles de otoño
+otono	5	Setas en el musgo	setas de colores sobre musgo verde con hojas de otoño, bellotas, un caracol y helechos en un bosque
+otono	6	Té en un día de lluvia	taza de té humeante con una manta de punto junto a una ventana con lluvia y árboles de otoño, velas y un libro
+otono	7	Erizo entre hojas	erizo pequeño entre hojas secas de colores, setas y bellotas en el suelo del bosque
+otono	8	Arces junto al lago	arces rojos y dorados reflejados en un lago en calma con montañas al fondo y cielo de atardecer
+otono	9	Cabaña de otoño	cabaña de madera con humo en la chimenea rodeada de árboles naranjas y amarillos y un camino de piedras
+otono	10	Ciervo en el bosque	ciervo con cornamenta en un claro de un bosque otoñal con hojas cayendo y rayos de sol
+otono	11	El espantapájaros	espantapájaros sonriente en un campo de calabazas y maíz con cuervos y cielo de atardecer
+otono	12	Castañas asadas	puesto de castañas asadas en una calle con farolas, hojas de otoño y casas antiguas
+otono	13	Bellotas y roble	rama de roble con bellotas y hojas marrones, amarillas y verdes con un pajarito
+otono	14	Puente en el parque	puente de piedra sobre un río en un parque otoñal con bancos, farolas y árboles de colores
+otono	15	Bici con calabazas	bicicleta antigua con una cesta llena de calabazas y flores apoyada en una valla con hojas de otoño
+otono	16	Búho en el árbol	búho en la rama de un árbol otoñal con hojas naranjas y luna llena detrás
+otono	17	Mesa de cosecha	mesa de madera con calabazas, maíz, uvas, manzanas, peras y un pan, con hojas de otoño
+otono	18	Paraguas rojo	persona con paraguas rojo paseando por una avenida de árboles otoñales bajo la lluvia
+otono	19	Granja en otoño	granja con granero rojo, silo, árboles de otoño y campos dorados con balas de paja
+otono	20	Gansos sobre el lago	bandada de gansos volando sobre un lago rodeado de árboles de otoño al atardecer
+relax	1	Jardín zen con bambú	jardín zen japonés con arena rastrillada, piedras, bambú, linterna de piedra y musgo
+relax	2	Loto y peces koi	flores de loto rosas en un estanque con peces koi naranjas y blancos y hojas de nenúfar
+relax	3	Pagoda entre niebla	pagoda japonesa entre montañas con niebla, pinos y cerezos en flor
+relax	4	Té matcha y cerezos	ceremonia del té con taza de matcha, tetera y ramas de cerezo en flor sobre una mesa baja
+relax	5	Piedras en la playa	piedras apiladas en una playa tranquila al atardecer con olas suaves y conchas
+relax	6	Estanque de koi	vista desde arriba de un estanque con peces koi de colores, nenúfares y piedras
+relax	7	Velas y flores	velas encendidas, flores, toallas enrolladas y piedras de spa con hojas verdes
+relax	8	Mariposas en el prado	prado lleno de flores silvestres de colores con mariposas y montañas suaves al fondo
+relax	9	Globos sobre el valle	globos aerostáticos de colores sobre un valle verde con un río y pueblos al amanecer
+relax	10	Cabaña junto al lago	cabaña de madera con muelle en un lago al amanecer con montañas, pinos y una barca
+relax	11	Luna sobre el mar	luna llena sobre el mar en calma con reflejos, estrellas y una pequeña isla con palmeras
+relax	12	Ballena en las estrellas	ballena que nada en un cielo estrellado de fantasía sobre un pueblo dormido
+relax	13	Bosque de bambú	sendero en un bosque de bambú alto con luz verde y un pequeño farolillo
+relax	14	Invernadero	invernadero de cristal lleno de plantas, flores y macetas con una regadera y un gato
+relax	15	Medusas	medusas de colores flotando en el océano azul con burbujas y rayos de luz
+relax	16	Cascada zen	cascada suave entre rocas con musgo, helechos y un pequeño puente de madera
+relax	17	Nenúfares	estanque con nenúfares en flor, libélulas y juncos al atardecer
+relax	18	Cactus y suculentas	macetas con cactus floridos y suculentas de colores en una estantería al sol
+relax	19	Rincón de lectura	rincón de lectura con sillón, cojines, plantas colgantes, libros y una ventana soleada
+relax	20	Atardecer en el lago	puesta de sol sobre un lago entre montañas con pinos y una canoa
+animal	21	Gatitos en la cesta	tres gatitos jugando en una cesta de mimbre con ovillos de lana y flores
+animal	22	Zorro en la nieve	zorro rojo en un bosque nevado con abetos y copos de nieve cayendo
+animal	23	Flamencos	flamencos rosas en una laguna con palmeras y atardecer
+animal	24	Tucán	tucán de colores en una rama de la selva con flores tropicales y hojas grandes
+animal	25	Lobo bajo la luna	lobo aullando en una roca bajo la luna llena con pinos y montañas
+animal	26	Mariquitas y flores	mariquitas y abejas sobre margaritas y amapolas en un jardín
+animal	27	Nutrias en el río	dos nutrias flotando de la mano en un río con nenúfares y juncos
+animal	28	Jirafa en la sabana	jirafa comiendo de una acacia en la sabana con el sol poniéndose
+animal	29	Caballito de mar	caballito de mar entre corales de colores, peces y algas
+animal	30	Conejitos en el jardín	conejitos entre tulipanes y zanahorias en un jardín de primavera
+paisaje	21	Lavanda en Provenza	campos de lavanda morada con una casa de piedra y cipreses al atardecer
+paisaje	22	Calle de Lisboa	calle empinada de Lisboa con tranvía amarillo, azulejos y flores en los balcones
+paisaje	23	Santorini	casas blancas con cúpulas azules en Santorini sobre el mar con buganvillas
+paisaje	24	Montañas nevadas	montañas nevadas con un lago turquesa, pinos y una cabaña
+paisaje	25	Mercado navideño	mercado de Navidad con puestos de madera, luces, árbol y nieve en una plaza
+paisaje	26	Templo en Kioto	templo japonés con cerezos en flor y un camino de piedras en Kioto
+paisaje	27	Pueblo de montaña	pueblo de montaña con casas de piedra, río y puente en primavera
+paisaje	28	Faro al atardecer	faro rojo y blanco sobre las rocas con olas y gaviotas al atardecer
+paisaje	29	Alhambra	vista de la Alhambra de Granada con jardines, fuentes y montañas nevadas
+paisaje	30	Callejón con flores	callejón estrecho con macetas de colores, escaleras y gatos al sol
+mandala	21	Mandala de otoño	mandala circular simétrico con hojas de arce, bellotas y calabazas en tonos otoñales
+mandala	22	Mandala de abejas	mandala circular simétrico con abejas, panales y flores amarillas
+mandala	23	Mandala de tortugas	mandala circular simétrico con tortugas marinas, conchas y olas
+mandala	24	Mandala de tulipanes	mandala circular simétrico de tulipanes rojos, rosas y amarillos con hojas
+mandala	25	Mandala navideño	mandala circular simétrico con acebo, piñas, estrellas y bolas de Navidad
