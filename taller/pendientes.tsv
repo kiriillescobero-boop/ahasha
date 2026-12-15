@@ -1,2 +1,2 @@
 # categoria	numero	titulo	media_id	miniatura	diseno	nota
-relax	2	Loto y peces koi	MAHdzEvqPqw	/tmp/hd/min-relax-2.png		imagen generada, falta el diseño
+relax	2	Loto y peces koi	MAHdzEvqPqw			generada y revisada (miniatura correcta); falta create-design (Canva en quota_cooldown 3 veces seguidas, 2026-12-15); reutilizar el media id
