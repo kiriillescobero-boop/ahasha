@@ -1,1 +1,2 @@
 # categoria	numero	titulo	media_id	miniatura	diseno	nota
+relax	2	Loto y peces koi				sin generar: generate-image falló 3 veces seguidas (2026-12-15, respuesta sin jobId y sin motivo); no hay media id, hay que generarla de cero
