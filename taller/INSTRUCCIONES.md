@@ -3,11 +3,23 @@
 La app «Pinta en Calma» descarga sola todo lo que hay en `laminas/` (lee `laminas/indice.tsv`).
 Cada lámina nueva se hace con la IA de Canva y se convierte aquí. Todo en español.
 
-## Qué lámina toca
+## Qué lámina toca (variedad de temas)
 
-1. Lee `taller/temas.tsv` (en orden) y `laminas/indice.tsv`.
-2. Toca la primera fila de `temas.tsv` cuya pareja categoría-número **no** esté en `laminas/indice.tsv`.
-3. Si `taller/pendientes.tsv` tiene una lámina a medias (ya generada o ya con diseño), termina esa primero, reutilizando su media id o su diseño, sin volver a generarla.
+1. Lee `taller/temas.tsv`, `laminas/indice.tsv`, `taller/pendientes.tsv` y las últimas líneas de `taller/registro.tsv`.
+2. Primero termina lo que haya a medias en `pendientes.tsv` (ya generado o ya con diseño), reutilizando su media id o su diseño.
+3. Después **alterna categorías**: cada lámina de una categoría distinta a la anterior, en este orden y dando la vuelta: animal, paisaje, mandala, relax, otono. Dentro de cada categoría coge el primer tema de `temas.tsv` que no esté en `laminas/indice.tsv`. Salta las categorías que no tengan temas pendientes.
+4. **No te atasques en un tema.** Si un tema falla, apunta el motivo y pasa a otro tema de la siguiente categoría. Un tema que ya ha fallado en 2 vueltas distintas (míralo en `registro.tsv`) se deja para el final.
+
+## Registro: qué se ha hecho y por qué ha fallado
+
+Apunta **cada intento** en `taller/registro.tsv`, una línea por lámina, con tabuladores:
+`fecha y hora (Madrid)	categoria	numero	titulo	resultado	motivo`
+
+- resultado: `publicada`, `fallo` o `a medias`.
+- motivo: si falla, el motivo concreto y en español: el texto exacto que devolvió Canva (por ejemplo «Your credit usage is cooling down» → «Canva en pausa por créditos»), el paso en el que falló (generar, diseño, exportar, descargar, convertir, publicar) y qué se probó. Si Canva no dio motivo, escríbelo así: «Canva no dio motivo (respuesta vacía, sin jobId)» y añade lo que se comprobó. Si se descartó por la imagen, di qué tenía mal (texto, foto real, recortada, poco bonita…).
+- Si queda a medias, apúntalo también en `pendientes.tsv` con el mismo motivo en la columna nota.
+
+Haz commit del registro junto con cada lámina, y también al terminar la vuelta aunque no se haya publicado nada.
 
 ## Pasos con Canva (conector de Canva)
 
@@ -27,7 +39,8 @@ Cada lámina nueva se hace con la IA de Canva y se convierte aquí. Todo en espa
 ## Freno de Canva
 
 - Canva deja más o menos una acción cada 5 minutos. Si responde «cooling down» o `quota_cooldown`, espera 5 minutos (`sleep 300`) y vuelve a probar. No repitas sin esperar.
-- Si Canva dice que no quedan créditos o falla 3 veces seguidas lo mismo, para, deja apuntado lo pendiente en `pendientes.tsv`, haz commit y termina.
+- Si un tema falla 2 veces seguidas, apúntalo con su motivo y pasa a otro tema de otra categoría.
+- Si Canva dice que no quedan créditos, o fallan 3 temas distintos seguidos, para: apunta lo pendiente y los motivos, haz commit y termina.
 - En cada sesión haz como mucho 6 láminas o 80 minutos de trabajo, lo que llegue antes.
 
 ## Reglas

@@ -1,0 +1,2 @@
+# fecha y hora (Madrid)	categoria	numero	titulo	resultado	motivo
+2026-12-16 07:57	relax	15	Medusas	fallo	Generar: Canva no dio motivo (respuesta vacía, sin jobId) 3 veces seguidas, la última tras esperar 5 min; comprobado que no se creó ninguna imagen
