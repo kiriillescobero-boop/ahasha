@@ -4,3 +4,4 @@
 2026-12-16 11:27	animal	21	Gatitos en la cesta	fallo	Generar: Canva no dio motivo (respuesta vacía, sin jobId) 2 veces seguidas, con 5 min de espera; comprobado que no se creó ninguna imagen. Coincide con la pausa por créditos que sí avisaba create-design
 2026-12-16 11:39	paisaje	21	Lavanda en Provenza	fallo	Generar: Canva no dio motivo (respuesta vacía, sin jobId) 1 vez; comprobado que no se creó ninguna imagen. Coincide con la pausa por créditos que sí avisaba create-design
 2026-12-16 11:47	relax	15	Medusas	a medias	Diseño: 2 intentos más (11:32 y 11:47) con la misma pausa por créditos (quota_cooldown); 7 en total en 56 min. Fin de la vuelta: 3 temas distintos bloqueados seguidos
+2026-12-16 13:59	relax	15	Medusas	publicada	Diseño creado a la primera en esta vuelta (la pausa por créditos ya había terminado)
