@@ -1,2 +1,2 @@
 # categoria	numero	titulo	media_id	miniatura	diseno	nota
-relax	15	Medusas				sin generar: generate-image falló 3 veces seguidas (2026-12-16, respuesta sin jobId y sin motivo; la última tras esperar 5 min); comprobado en Canva que no se creó ninguna imagen; hay que generarla de cero
+relax	15	Medusas	MAHd4QSOMJM	/tmp/hd/relax-15-mini.png		imagen generada, falta el diseño
